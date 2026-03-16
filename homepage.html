@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Father's House | Academic Excellence</title>
+    <style>
+        /* CSS STYLES */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f0f2f5;
+            color: #1c1e21;
+            line-height: 1.6;
+        }
+
+        /* Flexbox Navigation */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 8%;
+            background: #ffffff;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 1.6rem;
+            font-weight: 800;
+            color: #2c3e50;
+            letter-spacing: -1px;
+        }
+
+        .logo span { color: #3498db; }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #4b4f56;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover { color: #3498db; }
+
+        .btn-login {
+            background: #3498db;
+            color: #fff !important;
+            padding: 10px 24px;
+            border-radius: 50px;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 70vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);
+            color: white;
+            padding: 0 20px;
+        }
+
+        .hero h1 { font-size: 3.5rem; margin-bottom: 20px; }
+        .hero p { font-size: 1.2rem; max-width: 700px; opacity: 0.9; }
+
+        /* Login Card */
+        .section-container {
+            padding: 80px 10%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        .card {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            width: 100%;
+            max-width: 450px;
+        }
+
+        .card h2 { margin-bottom: 25px; text-align: center; color: #2c3e50; }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        input {
+            padding: 14px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 1rem;
+        }
+
+        .primary-btn {
+            background: #3498db;
+            color: white;
+            border: none;
+            padding: 14px;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .primary-btn:hover { background: #2980b9; }
+
+        /* Profile Layout */
+        .profile-card {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            max-width: 800px;
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        .profile-header {
+            display: flex;
+            align-items: center;
+            padding: 40px;
+            background: #f8f9fa;
+            border-bottom: 1px solid #eee;
+            gap: 25px;
+        }
+
+        .avatar {
+            width: 100px;
+            height: 100px;
+            background: #3498db;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 2rem;
+            font-weight: bold;
+        }
+
+        .stats-grid {
+            display: flex;
+            justify-content: space-around;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .stat-box h4 { color: #7f8c8d; font-size: 0.9rem; text-transform: uppercase; }
+        .stat-box p { font-size: 1.5rem; font-weight: bold; color: #2c3e50; }
+
+        footer { text-align: center; padding: 50px; color: #95a5a6; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">Excellence<span>Portal</span></div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#login">Login</a></li>
+                <li><a href="#profile">Profile</a></li>
+                <li><a href="#login" class="btn-login">Sign In</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Empowering the Next Generation</h1>
+        <p>A sophisticated digital environment for students and parents to track progress, access resources, and achieve academic brilliance.</p>
+    </section>
+
+    <section id="login" class="section-container">
+        <div class="card">
+            <h2>Student & Parent Login</h2>
+            <form>
+                <input type="text" placeholder="Student ID or Email">
+                <input type="password" placeholder="Password">
+                <button type="button" class="primary-btn">Log In to Dashboard</button>
+            </form>
+        </div>
+    </section>
+
+    <section id="profile" class="section-container">
+        <div class="profile-card">
+            <div class="profile-header">
+                <div class="avatar">AS</div>
+                <div>
+                    <h2>Alex Smith</h2>
+                    <p>English Language Intensive | Grade 12</p>
+                </div>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <h4>Attendance</h4>
+                    <p>98%</p>
+                </div>
+                <div class="stat-box">
+                    <h4>Current GPA</h4>
+                    <p>3.92</p>
+                </div>
+                <div class="stat-box">
+                    <h4>Assignments</h4>
+                    <p>24/25</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2026 Education Management System. All Rights Reserved.
+    </footer>
+
+</body>
+</html>
